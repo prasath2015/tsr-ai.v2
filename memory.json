@@ -1,0 +1,10 @@
+{
+  "history": [
+    "hello_from_snippet",
+    "test message",
+    "open youtube"
+  ],
+  "permissions": {
+    "shutdown": false
+  }
+}

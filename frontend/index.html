@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TSR AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <div class="brand">
+            <img src="logo.png" alt="TSR AI Logo" class="logo">
+            <div>
+                <h1>TSR AI</h1>
+                <span class="subtitle">Local Automation</span>
+            </div>
+        </div>
+        <span id="status" class="status idle">Idle</span>
+    </header>
+
+    <p id="phoneHint" class="phone-hint"></p>
+
+    <main>
+        <div class="chat-actions">
+            <button class="btn primary" onclick="voiceCommand()">🎙️ Speak</button>
+            <button class="btn secondary" onclick="toggleAutomation()">🤖 Auto</button>
+        </div>
+
+        <div class="chat" id="chat">
+            <div class="chat-messages" id="chatMessages">
+                <p class="hint" id="hint">Connecting…</p>
+            </div>
+            <form class="chat-input-wrap" id="chatForm" onsubmit="return sendText(event)">
+                <input type="text" id="chatInput" class="chat-input" placeholder="Type a command…" autocomplete="off">
+                <button type="submit" class="chat-send" id="sendBtn" aria-label="Send">Send</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>TSR AI • Private • Same WiFi for phone</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
